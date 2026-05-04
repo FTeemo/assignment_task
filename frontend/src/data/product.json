@@ -1,0 +1,99 @@
+import { Product } from "../types/product";
+
+/**
+ * Mock product data — a smartphone with color and storage variants.
+ */
+const product: Product = {
+  id: "prod-001",
+  name: "NovaPhone X Pro",
+  description:
+    "Experience the future with the NovaPhone X Pro. Featuring a stunning 6.7-inch AMOLED display, " +
+    "a powerful A17 Bionic chip, and an advanced triple-camera system. Available in three elegant " +
+    "colors and three storage capacities to suit your needs.",
+  defaultImage: "https://picsum.photos/seed/novaphone/600/600",
+  variants: [
+    {
+      name: "Color",
+      options: [
+        { label: "Midnight Black", value: "black" },
+        { label: "Silver Mist", value: "silver" },
+        { label: "Ocean Blue", value: "blue" },
+      ],
+    },
+    {
+      name: "Storage",
+      options: [
+        { label: "128 GB", value: "128" },
+        { label: "256 GB", value: "256" },
+        { label: "512 GB", value: "512" },
+      ],
+    },
+  ],
+  skus: [
+    {
+      id: "sku-black-128",
+      variantKey: "black:128",
+      price: 999,
+      stock: 15,
+      image: "https://picsum.photos/seed/black128/600/600",
+    },
+    {
+      id: "sku-black-256",
+      variantKey: "black:256",
+      price: 1099,
+      stock: 10,
+      image: "https://picsum.photos/seed/black256/600/600",
+    },
+    {
+      id: "sku-black-512",
+      variantKey: "black:512",
+      price: 1299,
+      stock: 5,
+      image: "https://picsum.photos/seed/black512/600/600",
+    },
+    {
+      id: "sku-silver-128",
+      variantKey: "silver:128",
+      price: 999,
+      stock: 0,
+      image: "https://picsum.photos/seed/silver128/600/600",
+    },
+    {
+      id: "sku-silver-256",
+      variantKey: "silver:256",
+      price: 1099,
+      stock: 8,
+      image: "https://picsum.photos/seed/silver256/600/600",
+    },
+    {
+      id: "sku-silver-512",
+      variantKey: "silver:512",
+      price: 1299,
+      stock: 3,
+      image: "https://picsum.photos/seed/silver512/600/600",
+    },
+    {
+      id: "sku-blue-128",
+      variantKey: "blue:128",
+      price: 999,
+      stock: 20,
+      image: "https://picsum.photos/seed/blue128/600/600",
+    },
+    {
+      id: "sku-blue-256",
+      variantKey: "blue:256",
+      price: 1099,
+      stock: 12,
+      image: "https://picsum.photos/seed/blue256/600/600",
+    },
+    {
+      id: "sku-blue-512",
+      variantKey: "blue:512",
+      price: 1299,
+      stock: 0,
+      image: "https://picsum.photos/seed/blue512/600/600",
+    },
+  ],
+};
+
+export default product;
